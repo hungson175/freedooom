@@ -134,12 +134,12 @@ fi
 
 # 9. Start Claude Code in each pane
 echo "Starting Claude Code in all panes..."
-tmux send-keys -t $SESSION_NAME:0.0 "cd $PROJECT_ROOT && claude" C-m
-tmux send-keys -t $SESSION_NAME:0.1 "cd $PROJECT_ROOT && claude" C-m
-tmux send-keys -t $SESSION_NAME:0.2 "cd $PROJECT_ROOT && claude" C-m
-tmux send-keys -t $SESSION_NAME:0.3 "cd $PROJECT_ROOT && claude" C-m
-tmux send-keys -t $SESSION_NAME:0.4 "cd $PROJECT_ROOT && claude" C-m
-tmux send-keys -t $SESSION_NAME:0.5 "cd $PROJECT_ROOT && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.0 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.1 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.2 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.3 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.4 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
+tmux send-keys -t $SESSION_NAME:0.5 "cd $PROJECT_ROOT && unset CLAUDECODE && claude" C-m
 
 # 10. Wait for Claude Code to start
 echo "Waiting 20 seconds for Claude Code instances..."
